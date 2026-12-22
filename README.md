@@ -1,6 +1,5 @@
-
 # PawGIS
-## Smart GIS-Based Campus Stray Animal Support System
+## GIS-Based Stray Animal Support and Management System in Türkiye
 
 ### Project Information
 
@@ -9,184 +8,306 @@
 - Course: GMT 352 - Geographical Information Systems
 - Instructor: Dr. Berk Anbaroğlu
 - Student: Defne Tekinaslan
-- Study Area: Beytepe Campus
+- Study Area: Türkiye
 - Academic Year: 2026-2027
 
 ## 1. Project Overview
 
-PawGIS is a GIS-based decision support system designed to support the welfare of stray animals on the Hacettepe University Beytepe Campus.
+PawGIS is a GIS-based decision support system designed to support stray animal welfare and the management of animal care facilities across Türkiye.
 
-The system aims to manage animal observations, feeding stations, water stations, shelters, volunteers, and maintenance activities through a spatial database.
+The project integrates administrative boundaries, population statistics, animal shelters, veterinary clinics, animal observations and service records into a spatial database.
+
+The system aims to help municipalities and other stakeholders understand the spatial distribution of animal care services and identify areas that may require further investigation or additional resources.
 
 ## 2. Problem Definition
 
-Stray animals need regular access to food, clean water, and suitable shelter. Without an organized spatial information system, identifying areas with insufficient resources and coordinating maintenance activities can be difficult.
+The geographical distribution of animal care facilities may vary between provinces and districts in Türkiye.
 
-PawGIS aims to address this problem by integrating geographical data and animal welfare information into a centralized spatial database.
+Without an integrated spatial information system, it can be difficult to compare the distribution of animal shelters and veterinary clinics across different administrative areas.
+
+PawGIS addresses this problem by combining real geographical datasets with population statistics and synthetic operational records.
+
+The system focuses on spatial analysis, resource planning and decision support rather than real-time animal tracking.
 
 ## 3. Project Objectives
 
-- Identify areas with frequent animal observations.
-- Map feeding stations, water stations, and shelters.
-- Analyze the spatial distribution of animal support resources.
-- Identify areas with insufficient resource coverage.
-- Support volunteer and maintenance activities.
-- Provide spatial information for campus management.
+- Map animal shelters across Türkiye.
+- Map veterinary clinics.
+- Analyze the distribution of facilities by province and district.
+- Compare facility counts with provincial population data.
+- Identify the nearest mapped animal care facility.
+- Identify potential gaps in mapped service coverage.
+- Manage animal observation and service records.
+- Support municipal decision-making through spatial analysis.
 
-## 4. UN Sustainable Development Goals
+## 4. United Nations Sustainable Development Goals
 
 ### SDG 11 - Sustainable Cities and Communities
 
-The project supports sustainable campus management by improving resource planning and promoting responsible coexistence between humans and animals.
+PawGIS supports sustainable urban and regional management by providing spatial information about animal care facilities and their geographical distribution.
+
+The project is indirectly related to Target 11.7 through the responsible management of public spaces and Target 11.3 through integrated and participatory urban planning.
 
 ### SDG 15 - Life on Land
 
-The project indirectly supports responsible management of terrestrial environments by considering animal welfare, environmental cleanliness, and interactions with local wildlife.
+The project indirectly supports responsible management of terrestrial environments by considering animal welfare, environmental conditions and interactions between domestic animals and wildlife.
 
-## 5. SDG Indicators
+## 5. SDG Indicators and Project Metrics
 
-The following project-specific indicators will be used:
+The following project-specific metrics will be calculated:
 
-- Percentage of animal observations within 100 meters of feeding stations.
-- Percentage of animal observations within 100 meters of water stations.
-- Percentage of campus area covered by animal support resources.
-- Number of areas requiring additional resources.
-- Percentage of completed maintenance activities.
+- Number of mapped animal shelters per province.
+- Number of mapped veterinary clinics per province.
+- Number of mapped facilities per 100,000 residents.
+- Average distance from synthetic animal observations to mapped facilities.
+- Percentage of synthetic observations within a selected distance of a facility.
+- Percentage of completed synthetic service records.
 
-These are local project indicators, not official UN SDG indicators.
+These metrics are local project indicators and are not official United Nations SDG indicators.
 
-The spatial analysis can indirectly support Target 11.7 by providing information for public-space management. Official Indicator 11.7.1 requires additional information about built-up areas and public open spaces.
+PawGIS may provide supporting spatial information for the management of public spaces under Target 11.7. However, calculating official Indicator 11.7.1 would require additional built-up area and public open-space data.
 
-## 6. Legal Aspects
+The current system does not directly measure official UN SDG indicators.
 
-The project will consider applicable Turkish legislation, including Animal Protection Law No. 5199 and Personal Data Protection Law No. 6698.
+## 6. Literature Review
 
-Data collection and publication will respect institutional permissions, dataset licenses, and personal privacy.
+Dias et al. (2013) investigated the size and spatial distribution of stray dog populations at the University of Sao Paulo campus in Brazil.
 
-Any proposed animal support locations must be evaluated by the responsible authorities before implementation.
+The researchers used geographical coordinates and spatial density analysis to study the distribution of animal observations. They identified relationships between dog sightings and food sources.
 
-## 7. Ethical Aspects
+PawGIS adopts the spatial observation and proximity analysis approaches used in this study.
+
+However, the original research findings are not assumed to represent animal populations in Türkiye.
+
+Reference:
+
+Dias, R. A., et al. (2013). Size and spatial distribution of stray dog population in the University of Sao Paulo campus, Brazil. Preventive Veterinary Medicine, 110(2), 263-273.
+
+DOI:
+https://doi.org/10.1016/j.prevetmed.2012.12.002
+
+Scopus EID: 2-s2.0-84876993203
+
+## 7. Legal Aspects
+
+The project considers the applicable Turkish legislation, particularly:
+
+- Animal Protection Law No. 5199, including its amendments.
+- Personal Data Protection Law No. 6698.
+- Municipal responsibilities regarding stray animal care.
+- Geographical data licenses and usage permissions.
+
+Any real-world animal care intervention must be evaluated by the responsible authorities.
+
+PawGIS is an academic decision support prototype and does not authorize animal collection, relocation or facility construction.
+
+## 8. Ethical Aspects
 
 - Animal welfare must be respected.
 - Animals must not be disturbed during data collection.
 - Personal information must be protected.
 - Sensitive animal locations must not be publicly disclosed.
-- Artificial data must be clearly identified.
+- Real and synthetic data must be clearly distinguished.
+- Missing information must not be presented as verified data.
 - Environmental and public health impacts must be considered.
 
-## 8. Mini-World Definition
+## 9. Mini-World Definition
 
-The mini-world of PawGIS is limited to the Hacettepe University Beytepe Campus.
+The geographical scope of PawGIS covers Türkiye.
 
-It includes:
+The system includes provinces, districts, animal care facilities, animal observations, users and service records.
 
-- Campus areas
-- Animal observations
-- Feeding stations
-- Water stations
-- Shelters
-- Volunteers
-- Maintenance records
+Animal care facilities include animal shelters and veterinary clinics.
 
-The system will represent spatial locations and relationships between these entities.
+The system uses real administrative boundaries and facility locations together with synthetic operational data for testing.
 
-The project does not involve real-time animal tracking or physical sensor installation.
+Animal observations represent observation events rather than unique animals.
 
-## 9. Actors and Stakeholders
+The project excludes real-time GPS tracking, sensor installation and physical implementation.
 
-### Students
+## 10. Actors and Stakeholders
 
-Submit animal observations and report resource needs.
+### Citizens
+
+Submit animal observations and view facility information.
 
 ### Volunteers
 
-Monitor feeding stations, provide resources, and record maintenance activities.
-
-### Campus Management
-
-Evaluate resource distribution and plan suitable support locations.
+Support authorized animal care activities and report service needs.
 
 ### Veterinarians
 
-Review relevant animal welfare observations.
+Review animal welfare observations and record relevant veterinary services.
 
-### System Administrator
+### Municipal Authorities
 
-Manage the spatial database and maintain data quality.
+Analyze facility distribution and evaluate potential resource gaps.
 
-## 10. Functional Requirements
+### System Administrators
 
-- FR01: Store animal observation records.
-- FR02: Manage feeding station information.
-- FR03: Manage water station information.
-- FR04: Manage shelter information.
-- FR05: Store volunteer records.
-- FR06: Record maintenance activities.
-- FR07: Identify the nearest support stations.
-- FR08: Analyze resource coverage areas.
-- FR09: Identify underserved areas.
-- FR10: Generate spatial query results.
+Manage the spatial database, access permissions and data quality.
 
-## 11. Non-Functional Requirements
+## 11. Functional Requirements
 
-- NFR01: The database must maintain data integrity.
-- NFR02: Spatial data must use a consistent coordinate reference system.
-- NFR03: Personal information must be protected.
-- NFR04: Artificial data must be distinguishable from real data.
-- NFR05: The system must support spatial SQL queries.
-- NFR06: Project documentation must be accessible through GitHub.
+- FR01: Store province and district information.
+- FR02: Manage animal care facility locations.
+- FR03: Store provincial population statistics.
+- FR04: Store georeferenced animal observations.
+- FR05: Manage users and user roles.
+- FR06: Record animal care services.
+- FR07: Find the nearest mapped facility.
+- FR08: Analyze facilities by province and district.
+- FR09: Calculate population-based facility indicators.
+- FR10: Identify potential gaps in mapped facility coverage.
+- FR11: Generate spatial query results and maps.
 
-## 12. Planned Technologies
+## 12. Non-Functional Requirements
+
+- NFR01: Maintain database integrity using primary and foreign keys.
+- NFR02: Use consistent coordinate reference systems.
+- NFR03: Calculate spatial distances in meters.
+- NFR04: Protect personal and sensitive information.
+- NFR05: Distinguish real and synthetic records.
+- NFR06: Maintain data source and license information.
+- NFR07: Support reproducible spatial SQL queries.
+- NFR08: Maintain project documentation through GitHub.
+
+## 13. Database Design
+
+The database includes five main entities:
+
+1. administrative_areas
+2. facilities
+3. animal_observations
+4. users
+5. service_records
+
+The administrative_areas entity includes provinces and districts with a hierarchical relationship.
+
+The facilities entity stores animal shelters and veterinary clinics.
+
+Unknown facility capacity values will remain NULL.
+
+At least 200 synthetic rows per entity will be generated in
+a separate testing environment in accordance with the grading
+rubric. Synthetic reference areas and facilities will not be
+presented as real geographical information.
+
+## 14. Real-Life Datasets
+
+| Dataset | Source | Raw Record Count |
+| --- | --- | ---: |
+| Province boundaries | geoBoundaries ADM1 | 81 |
+| District boundary features | geoBoundaries ADM2 | 999 |
+| Animal shelter features | OpenStreetMap | 254 |
+| Veterinary clinic features | OpenStreetMap | 714 |
+| Province population | TurkStat ADNKS 2025 | 81 |
+| Total | | 2129 |
+
+The OpenStreetMap datasets were extracted on 22 December 2026.
+
+Province boundaries represent 2026, while district
+boundaries represent 2021.
+
+Population data represents 31 December 2025.
+
+Raw record counts do not represent verified counts of
+unique facilities or official administrative districts.
+
+Data cleaning, duplicate checks, geometry validation and
+administrative matching will be performed before analysis.
+
+## 15. Data Limitations
+
+OpenStreetMap does not provide a complete official
+inventory of animal care facilities in Türkiye.
+
+Some facility names, capacities and other attributes are missing.
+
+Some district boundary features represent islands or have
+missing administrative information.
+
+The administrative datasets have different reference years.
+
+Human population statistics are used for regional
+comparisons and do not represent stray animal populations.
+
+Synthetic records are used only for testing purposes.
+
+## 16. Planned Spatial Queries
+
+1. Count mapped animal shelters by province.
+2. Count mapped veterinary clinics by district.
+3. Calculate mapped facilities per 100,000 residents.
+4. Find the nearest mapped facility to an animal observation.
+5. Identify observations outside a selected facility buffer.
+6. Identify districts without recorded facilities.
+7. Analyze synthetic animal care service records.
+
+## 17. Planned Technologies
 
 - QGIS
 - PostgreSQL
 - PostGIS
-- GeoPackage
 - DBeaver
+- GeoPackage
+- OpenStreetMap
+- Overpass Turbo
 - Draw.io
 - GitHub
 
-## 13. Planned Database Design
+## 18. System Design Diagrams
 
-The database will initially include seven entities:
+- Entity-Relationship Diagram
+- Class Diagram
+- Use Case Diagram
+- Sequence Diagram
 
-1. Campus Areas
-2. Animal Observations
-3. Feeding Stations
-4. Water Stations
-5. Shelters
-6. Volunteers
-7. Maintenance Records
+The diagrams are being revised to reflect the national
+scope of the project.
 
-At least 200 artificial records per table will be generated for database testing, in accordance with the project grading rubric.
+## 19. Project Status
 
-Real-life geographical data will also be integrated into the system.
+- [x] Project topic selection
+- [x] GitHub repository creation
+- [x] Literature selection
+- [x] Expansion of the study area to Türkiye
+- [x] Real-life data collection
+- [ ] Updated system design diagrams
+- [ ] Spatial data cleaning
+- [ ] PostgreSQL/PostGIS database implementation
+- [ ] Synthetic data generation
+- [ ] Spatial SQL queries
+- [ ] Results and maps
+- [ ] Final report
 
-## 14. Planned Spatial Queries
+## 20. References and Data Sources
 
-1. Find the nearest feeding station.
-2. Identify animal observations without nearby water stations.
-3. Calculate animal observation density by campus area.
-4. Generate feeding station coverage areas.
-5. Identify areas requiring additional support resources.
-6. Identify stations requiring maintenance.
+- United Nations Sustainable Development Goals:
+  https://sdgs.un.org/goals
 
-## 15. Project Schedule
+- SDG 11:
+  https://sdgs.un.org/goals/goal11
 
-| Date | Milestone |
-| --- | --- |
-| 8 December 2026 | Project definition and requirements I |
-| 15 December 2026 | Requirements II and system diagrams |
-| 22 December 2026 | Database implementation and queries |
-| 27 December 2026 | Final report submission |
+- SDG 15:
+  https://sdgs.un.org/goals/goal15
 
-## 16. Project Status
+- geoBoundaries:
+  https://www.geoboundaries.org/
 
-The project is currently in the requirements and system design phase.
+- OpenStreetMap contributors:
+  https://www.openstreetmap.org/copyright
 
-## 17. References
+- Overpass Turbo:
+  https://overpass-turbo.eu/
 
-- United Nations Sustainable Development Goals: https://sdgs.un.org/goals
-- SDG 11: https://sdgs.un.org/goals/goal11
-- SDG 15: https://sdgs.un.org/goals/goal15
+- TurkStat, Address Based Population Registration System, 2025:
+  https://veriportali.tuik.gov.tr/tr/press/53899/metadata
+
+- Animal Protection Law No. 5199:
+  https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5199.pdf
+
+- Dias et al. (2013):
+  https://doi.org/10.1016/j.prevetmed.2012.12.002
+
 - GMT 352 Final Project Guidelines
